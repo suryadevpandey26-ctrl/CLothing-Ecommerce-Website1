@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Learn about E-Com Website - Atlanta's premier clothing store. Discover our mission, values, and commitment to quality fashion since 2020.">
+    <meta name="keywords" content="about us, clothing store atlanta, fashion brand, ecom website, premium clothing">
+    <meta name="author" content="E-Com Website">
+    <meta name="robots" content="index, follow">
+    <title>About Us | E-Com Website | Premium Clothing Store Atlanta</title>
+    
+    <!-- Preconnect for faster loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+
+    <style>
+
+        /* Hide top bar on mobile devices */
+@media (max-width: 767px) {
+    .top-bar {
+        display: none;
+    }
+}
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #000000;
+            --secondary: #c59d5f;
+            --dark: #111111;
+            --light: #ffffff;
+            --gray: #f8f9fa;
+            --gray-dark: #6c757d;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --shadow: 0 5px 20px rgba(0,0,0,0.05);
+            --shadow-hover: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            background: var(--light);
+            color: var(--dark);
+            scroll-behavior: smooth;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background: var(--dark);
+            color: var(--light);
+            padding: 8px 0;
+            font-size: 13px;
+        }
+
+        .top-bar a {
+            color: var(--light);
+            margin-left: 20px;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .top-bar a:hover {
+            color: var(--secondary);
+        }
+
+        .top-bar-left i {
+            margin-right: 5px;
+        }
+
+        /* Header */
+        .main-header {
+            background: var(--light);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .navbar-brand {
+            font-size: 26px;
+            font-weight: 700;
+        }
+
+        .brand-icon {
+            color: var(--secondary);
+            margin-right: 8px;
+        }
+
+        .brand-text {
+            color: var(--dark);
+        }
+
+        .brand-text .highlight {
+            color: var(--secondary);
+        }
+
+        .nav-link {
+            font-weight: 500;
+            margin: 0 10px;
+            position: relative;
+            transition: var(--transition);
+            color: var(--dark);
+            text-decoration: none;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--secondary);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        /* Header Icons - Only Cart */
+        .header-icons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .icon-link {
+            color: var(--dark);
+            font-size: 20px;
+            position: relative;
+            transition: var(--transition);
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 0;
+        }
+
+        .icon-link:hover {
+            color: var(--secondary);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -12px;
+            background: var(--secondary);
+            color: white;
+            font-size: 10px;
+            padding: 2px 6px;
+            border-radius: 50%;
+        }
+
+        /* Page Header / Breadcrumb */
+        .page-header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%);
+            padding: 60px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=1600&h=400&fit=crop') center/cover no-repeat;
+            opacity: 0.2;
+        }
+
+        .page-header .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .page-header h1 {
+            font-size: 48px;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .breadcrumb {
+            background: transparent;
+            padding: 0;
+            margin: 0;
+        }
+
+        .breadcrumb-item {
+            color: rgba(255,255,255,0.8);
+            font-size: 16px;
+        }
+
+        .breadcrumb-item a {
+            color: var(--secondary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .breadcrumb-item a:hover {
+            color: white;
+        }
+
+        .breadcrumb-item.active {
+            color: white;
+        }
+
+        .breadcrumb-item + .breadcrumb-item::before {
+            color: rgba(255,255,255,0.6);
+            content: "›";
+            font-size: 18px;
+        }
+
+        /* About Section */
+        .about-section {
+            padding: 80px 0;
+        }
+
+        .about-img {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-hover);
+        }
+
+        .about-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .about-img:hover img {
+            transform: scale(1.05);
+        }
+
+        .about-content h2 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+
+        .about-content h2 span {
+            color: var(--secondary);
+        }
+
+        .about-content .lead {
+            font-size: 18px;
+            color: var(--secondary);
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        .about-content p {
+            color: var(--gray-dark);
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .about-stats {
+            display: flex;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--secondary);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: var(--gray-dark);
+        }
+
+        /* Mission & Vision Section */
+        .mission-section {
+            padding: 80px 0;
+            background: var(--gray);
+        }
+
+        .mission-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            transition: var(--transition);
+            height: 100%;
+            box-shadow: var(--shadow);
+        }
+
+        .mission-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .mission-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+        }
+
+        .mission-icon i {
+            font-size: 40px;
+            color: white;
+        }
+
+        .mission-card h3 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .mission-card p {
+            color: var(--gray-dark);
+            line-height: 1.7;
+        }
+
+        /* Values Section */
+        .values-section {
+            padding: 80px 0;
+        }
+
+        .value-card {
+            text-align: center;
+            padding: 30px;
+            transition: var(--transition);
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .value-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(197, 157, 95, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+
+        .value-icon i {
+            font-size: 32px;
+            color: var(--secondary);
+        }
+
+        .value-card h4 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .value-card p {
+            color: var(--gray-dark);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            padding: 80px 0;
+            background: var(--gray);
+        }
+
+        .accordion-item {
+            border: none;
+            background: transparent;
+            margin-bottom: 20px;
+        }
+
+        .accordion-button {
+            background: white;
+            border-radius: 12px !important;
+            padding: 20px 25px;
+            font-weight: 600;
+            font-size: 18px;
+            color: var(--dark);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .accordion-button:not(.collapsed) {
+            background: var(--secondary);
+            color: white;
+            box-shadow: none;
+        }
+
+        .accordion-button:focus {
+            box-shadow: none;
+            border-color: transparent;
+        }
+
+        .accordion-button::after {
+            background-size: 20px;
+        }
+
+        .accordion-body {
+            background: white;
+            border-radius: 0 0 12px 12px;
+            padding: 25px;
+            color: var(--gray-dark);
+            line-height: 1.7;
+            box-shadow: var(--shadow);
+            margin-top: -5px;
+        }
+
+        /* Team Section */
+        .team-section {
+            padding: 80px 0;
+        }
+
+        .team-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            text-align: center;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .team-img {
+            overflow: hidden;
+        }
+
+        .team-img img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .team-card:hover .team-img img {
+            transform: scale(1.05);
+        }
+
+        .team-info {
+            padding: 20px;
+        }
+
+        .team-info h4 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .team-info p {
+            color: var(--secondary);
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .team-social {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .team-social a {
+            width: 35px;
+            height: 35px;
+            background: rgba(197, 157, 95, 0.1);
+            color: var(--secondary);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .team-social a:hover {
+            background: var(--secondary);
+            color: white;
+        }
+
+        /* Footer - Links NOT Clickable */
+        .footer {
+            background: var(--dark);
+            color: #999;
+            padding: 60px 0 20px;
+        }
+
+        .footer-logo {
+            font-size: 26px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo i {
+            color: var(--secondary);
+        }
+
+        .footer-logo span {
+            color: white;
+        }
+
+        .footer-logo span span {
+            color: var(--secondary);
+        }
+
+        .footer h4 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+
+        .footer ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer ul li a {
+            color: #999;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .footer ul li a:hover {
+            color: var(--secondary);
+            padding-left: 5px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            width: 35px;
+            height: 35px;
+            background: rgba(255,255,255,0.1);
+            color: white;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin-right: 8px;
+            transition: var(--transition);
+            text-decoration: none;
+            cursor: default;
+            pointer-events: none;
+        }
+
+        .social-links a:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        .payment-methods img {
+            width: 40px;
+            margin-right: 5px;
+            background: white;
+            border-radius: 5px;
+            padding: 5px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            margin-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 13px;
+        }
+
+        /* Buttons */
+        .btn-primary {
+            background: var(--secondary);
+            color: white;
+            padding: 12px 32px;
+            border-radius: 40px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 500;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background: #b8860b;
+            transform: translateY(-2px);
+            color: white;
+        }
+
+        /* Modal */
+        .error-modal .modal-content {
+            border-radius: 20px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .error-modal .modal-body i {
+            font-size: 60px;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .error-modal .modal-body h4 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .error-modal .modal-body p {
+            color: var(--gray-dark);
+            margin-bottom: 0;
+        }
+
+        .error-modal .modal-footer {
+            border-top: none;
+            justify-content: center;
+            padding-top: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 991px) {
+            .page-header h1 {
+                font-size: 36px;
+            }
+            
+            .about-content {
+                margin-top: 40px;
+            }
+            
+            .about-stats {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .about-section, .mission-section, .values-section, .faq-section, .team-section {
+                padding: 50px 0;
+            }
+            
+            .page-header {
+                padding: 40px 0;
+            }
+            
+            .page-header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 col-12">
+                <div class="top-bar-left">
+                    <i class="fas fa-map-marker-alt"></i> 523 Peachtree Street, Atlanta, GA 30303
+                    <i class="fas fa-phone ms-3"></i> +1 (404) 555-0123
+                </div>
+            </div>
+            <div class="col-md-6 col-12 text-md-end">
+                <div class="top-bar-right">
+                    <a href="#" onclick="showErrorModal()"><i class="fas fa-headset"></i> 24/7 Support</a>
+                    <a href="#" onclick="showErrorModal()"><i class="fas fa-truck"></i> Track Order</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Header / Navbar -->
+<header class="main-header">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-tshirt brand-icon"></i>
+                <span class="brand-text">E-Com <span class="highlight">Website</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="header-icons">
+                    <button class="icon-link cart-icon" onclick="showCartErrorModal()">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- Page Header with Breadcrumb -->
+<section class="page-header">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <h1>About Us</h1>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">About Us</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="about-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=600&h=500&fit=crop" alt="Our Store" width="600" height="500">
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="about-content">
+                    <h2>Our <span>Story</span></h2>
+                    <p class="lead">Premium Fashion Since 2020</p>
+                    <p>Founded in Atlanta, Georgia, E-Com Website began with a simple mission: to provide high-quality, stylish clothing that empowers individuals to express their unique personality. What started as a small boutique has grown into a trusted destination for fashion-forward individuals across the United States.</p>
+                    <p>Our commitment to quality, sustainability, and exceptional customer service has made us a favorite among style-conscious shoppers. We carefully curate each collection to ensure we offer the latest trends without compromising on comfort or durability.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label">Brand Partners</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Mission & Vision Section -->
+<section class="mission-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>To inspire confidence and self-expression through high-quality, accessible fashion. We strive to make every individual feel empowered and stylish, regardless of their budget or lifestyle.</p>
+                </div>
+            </div>
+            <div class="col-lg-6 mb-4">
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>To become America's most trusted online clothing destination, known for exceptional quality, sustainable practices, and an unparalleled shopping experience that brings joy to every customer.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Our Values Section -->
+<section class="values-section">
+    <div class="container">
+        <div class="section-header text-center mb-5">
+            <h2>Our Core <span>Values</span></h2>
+            <p>The principles that guide everything we do</p>
+        </div>
+        <div class="row">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h4>Quality First</h4>
+                    <p>We never compromise on quality. Every product is carefully selected and tested to ensure it meets our high standards.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h4>Sustainability</h4>
+                    <p>Committed to eco-friendly practices and sustainable materials to protect our planet for future generations.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h4>Customer First</h4>
+                    <p>Your satisfaction is our priority. We're dedicated to providing exceptional service and support at every step.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h4>Innovation</h4>
+                    <p>Constantly evolving to bring you the latest trends and the best shopping experience possible.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq-section">
+    <div class="container">
+        <div class="section-header text-center mb-5">
+            <h2>Frequently Asked <span>Questions</span></h2>
+            <p>Everything you need to know about our store</p>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                <i class="fas fa-truck me-3"></i> What are your shipping options?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                We offer free standard shipping on all orders over $50 within the continental USA. Express shipping (2-3 business days) is available for $12.99, and overnight shipping is available for $24.99. All orders are processed within 24-48 hours.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                <i class="fas fa-exchange-alt me-3"></i> What is your return policy?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                We offer a 30-day return policy on all unworn, unwashed items with original tags attached. Returns are free and easy - simply initiate your return through your account or contact our customer service team. Refunds are processed within 5-7 business days after we receive the return.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                <i class="fas fa-credit-card me-3"></i> What payment methods do you accept?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                We accept all major credit cards (Visa, Mastercard, American Express, Discover), PayPal, Apple Pay, Google Pay, and Shop Pay. All transactions are secure and encrypted to protect your information.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                <i class="fas fa-ruler me-3"></i> How do I find my correct size?
+                            </button>
+                        </h2>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                We provide a detailed size guide on every product page. Simply click the "Size Guide" button to see measurements and fit recommendations. If you're between sizes, we recommend sizing up for a comfortable fit. Our customer service team is also available to help with sizing questions.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                <i class="fas fa-globe me-3"></i> Do you ship internationally?
+                            </button>
+                        </h2>
+                        <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Currently, we ship to all 50 US states and select international destinations including Canada, United Kingdom, Australia, and most European countries. International shipping rates and delivery times vary by location. Please check our shipping page for more details.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                                <i class="fas fa-gift me-3"></i> Do you offer gift cards?
+                            </button>
+                        </h2>
+                        <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes! We offer digital gift cards in any amount starting from $25. Gift cards are delivered via email and can be used on any purchase. They never expire and make the perfect gift for any fashion lover.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-5 col-md-6 mb-4">
+                <div class="footer-logo">
+                    <i class="fas fa-tshirt"></i>
+                    <span>E-Com <span>Website</span></span>
+                </div>
+                <p>Premium clothing store based in Atlanta, USA. Bringing you the latest fashion trends with exceptional quality and service.</p>
+               
+            </div>
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h4>Policy Pages</h4>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms-&-condtions.html">Terms & Conditions</a></li>
+                    <li><a href="disclaimer.html">Disclaimer</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-md-6 mb-4">
+                <div class="footer-contact">
+                    <p><i class="fas fa-map-marker-alt"></i> 523 Peachtree Street, Atlanta, GA 30303</p>
+                    <p><i class="fas fa-phone"></i> +1 (404) 555-0123</p>
+                    <p> support@ecomwebsite.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 E-Com Website. All Rights Reserved. Designed with <i class="fas fa-heart"></i> in Atlanta, USA.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Error Modal -->
+<div class="modal fade error-modal" id="errorModal" tabindex="-1" data-bs-backdrop="static">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-body text-center">
+                <i class="fas fa-exclamation-triangle"></i>
+                <h4>Oops! Something Went Wrong</h4>
+                <p>Due to some technical error, we could not process your action. Please try again later.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-primary" data-bs-dismiss="modal">Got it</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Cart Error Modal -->
+<div class="modal fade error-modal" id="cartErrorModal" tabindex="-1" data-bs-backdrop="static">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-body text-center">
+                <i class="fas fa-shopping-cart"></i>
+                <h4>Cannot Add to Cart</h4>
+                <p>We could not add this product to cart due to a technical error. Please try again later.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-primary" data-bs-dismiss="modal">Got it</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    let errorModal, cartErrorModal;
+    
+    document.addEventListener('DOMContentLoaded', function() {
+        errorModal = new bootstrap.Modal(document.getElementById('errorModal'));
+        cartErrorModal = new bootstrap.Modal(document.getElementById('cartErrorModal'));
+    });
+    
+    function showErrorModal() {
+        if (errorModal) errorModal.show();
+    }
+    
+    function showCartErrorModal() {
+        if (cartErrorModal) cartErrorModal.show();
+    }
+    
+    window.showErrorModal = showErrorModal;
+    window.showCartErrorModal = showCartErrorModal;
+</script>
+</body>
+</html>
